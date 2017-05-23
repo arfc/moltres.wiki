@@ -1,3 +1,3 @@
 # Moltres
 
-Moltres is a finite element MOOSE application for simulation molten salt reactors licensed under LGPL terms.
+Moltres is a finite element MOOSE application for simulating molten salt reactors. It is licensed under LGPL terms.
