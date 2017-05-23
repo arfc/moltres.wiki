@@ -1,3 +1,3 @@
 # Kernels
 
-[Go here](http://mathurl.com/5euwuy)
+![Random image](http://mathurl.com/5euwuy.png)
