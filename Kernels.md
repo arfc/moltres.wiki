@@ -2,11 +2,15 @@ This page shows the mathematical forms of the governing equation pieces that eac
 
 ### CoupledFissionEigenKernel
 
-![](http://mathurl.com/luq5wyc.png)
+![](http://mathurl.com/m22e62f.png)
 
 ### CoupledFissionKernel
 
+![](http://mathurl.com/luq5wyc.png)
+
 ### CoupledScalarAdvection
+
+![](http://mathurl.com/kw242t6.png)
 
 ### DelayedNeutronSource
 
